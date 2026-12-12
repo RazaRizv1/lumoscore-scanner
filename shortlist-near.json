@@ -1,0 +1,1 @@
+{"chain":"near","base":"wrap.near","at":"2026-12-12T06:40:57.962Z","amounts":[1,10,100],"note":"Candidates from a snapshot of Rhea classic pools; re-check live (get_return) before trusting any of them.","loops":[{"path":["zolanear-1726.meme-cooking.near","zec.omft.near"],"ret":{"1":0.998281},"pools":{"1":["6594","6607","6065"]},"best_ratio":0.998281}]}
